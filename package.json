@@ -1,0 +1,30 @@
+{
+  "name": "pdf-extractor",
+  "version": "1.0.0",
+  "description": "Extract information from PDF bank statements and documents",
+  "main": "extract_pdf_info.js",
+  "scripts": {
+    "start": "node extract_pdf_structured.js zitouna.pdf",
+    "extract": "node extract_pdf_structured.js zitouna.pdf",
+    "extract:json": "node extract_pdf_structured.js zitouna.pdf -o bank_statement.json",
+    "extract:text": "node extract_pdf_structured.js zitouna.pdf --raw -t bank_statement.txt",
+    "extract:all": "node extract_pdf_structured.js zitouna.pdf -o bank_statement.json -t bank_statement.txt"
+  },
+  "keywords": [
+    "pdf",
+    "extractor",
+    "bank-statement",
+    "ocr",
+    "data-extraction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^3.11.174"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
